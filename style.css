@@ -1,0 +1,151 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+
+  display: flex;
+  justify-content: center;
+
+  padding-top: 50px;
+}
+
+.container {
+  width: 450px;
+
+  background: white;
+
+  padding: 20px;
+
+  border-radius: 10px;
+
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  margin-bottom: 20px;
+}
+
+input,
+select,
+button {
+  padding: 12px;
+  font-size: 16px;
+}
+
+button {
+  background: green;
+  color: white;
+
+  border: none;
+
+  cursor: pointer;
+
+  border-radius: 5px;
+}
+
+button:hover {
+  background: darkgreen;
+}
+
+h2 {
+  margin-bottom: 20px;
+}
+
+.expense-item {
+  background: #eeeeee;
+
+  padding: 10px;
+
+  margin-bottom: 10px;
+
+  border-radius: 5px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.delete-btn {
+  background: red;
+
+  color: white;
+
+  border: none;
+
+  padding: 6px 10px;
+
+  border-radius: 5px;
+
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background: darkred;
+}    
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+
+    /* Background Image */
+    background: url("bg.jpg"); 
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main Box */
+.container{
+    background: rgba(255,255,255,0.9);
+    padding: 30px;
+    border-radius: 15px;
+    width: 350px;
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+/* Inputs */
+input, select{
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+/* Button */
+button{
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 8px;
+
+    background: green;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+button:hover{
+    background: darkgreen;
+}
